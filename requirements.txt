@@ -1,0 +1,19 @@
+# =============================================================================
+# L3 — Système RBAC Sécurisé · BMI Industrie · AI4BMI
+# Dépendances Python
+#
+# Installation :
+#   pip install -r requirements.txt
+#
+# Sur Kali Linux / Debian (environnement géré) :
+#   pip install -r requirements.txt --break-system-packages
+# =============================================================================
+
+# Framework web
+Flask>=2.3.0
+
+# JWT (JSON Web Tokens) — authentification stateless
+PyJWT>=2.8.0
+
+# Cryptographie — hachage PBKDF2 des mots de passe
+cryptography>=41.0.0
